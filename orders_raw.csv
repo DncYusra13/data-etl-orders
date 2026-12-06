@@ -1,0 +1,7 @@
+order_id,customer_city,product,quantity,unit_price
+101,  karabuk , Laptop ,1,25000
+102,ANKARA,mouse,2,450
+103,istanbul,Keyboard,-1,800
+104,,Monitor,1,6200
+105,  Bursa , headset ,3,
+106,karabuk,USB Hub,2,350

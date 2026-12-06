@@ -1,0 +1,4 @@
+order_id,customer_city,product,quantity,unit_price,total_amount
+101,Karabuk,Laptop,1,25000.0,25000.0
+102,Ankara,Mouse,2,450.0,900.0
+106,Karabuk,Usb Hub,2,350.0,700.0
